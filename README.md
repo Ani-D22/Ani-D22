@@ -10,8 +10,8 @@
 ---
 
 ## 🚀 About Me
-- 💼 **Software Developer (Enterprise Systems) @ <a href="https://www.hotwaxsystems.com/">HotWax Systems</a>**
-  Working on large-scale **enterprise commerce systems** using Apache OFBiz, Moqui, and Java-based backend architectures.
+- 💼 **Software Developer (Enterprise Systems)**
+  Working on large-scale **enterprise commerce systems** using Java, Spring Boot and Microservices based systems.
 
 - 🎓 **Master of Computer Application from IPS Academy (RGPV, 2025)**
 - 🏆 **Secured Global Rank #1005 in TCS CodeVita Season 12**
@@ -24,11 +24,11 @@
 
 ---
 
-<h2 align="center" >
+<!-- <h2 align="center" >
   My Projects <a href="https://github.com/orgs/HotWaxSystemsOrg/repositories">@HotWaxSystems</a>
 </h2>
 
----
+--- -->
 
 ## 📦 My Framework: `Generic Entity Framework`
 
