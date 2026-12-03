@@ -91,12 +91,12 @@
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ANi-D22&show_icons=true&theme=dark" width="50%">
 </p>
 
----
+--- -->
 
 ## ⚡ Fun Facts About Me
 - 🎮 I love playing FIFA & watching football
